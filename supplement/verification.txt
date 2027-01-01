@@ -1,0 +1,17 @@
+Python 3.12.14 NumPy 2.3.5
+PASS  M_2 normalized matrix-unit Gram, diag 64, off 16
+PASS  M_3 normalized matrix-unit Gram, diag 729, off 81
+PASS  M_4 normalized matrix-unit Gram, diag 4096, off 256
+PASS  M_5 normalized matrix-unit Gram, diag 15625, off 625
+PASS  integer incidence identities
+PASS  25 Gaussian-integer nodes x 36 entries, complex block identity
+      Each real/imaginary part has degree <=4 in each variable.
+PASS  independent quaternion evaluation, 5 real nodes x 144 Gram entries
+      Plus three fixed right directions at each node, eigenvalue 96 c^2.
+PASS  numerical max errors (squared spectrum relative to largest,
+      projector distance squared, map residual, relative condition)
+      9.667e-16 1.776e-15 1.021e-14 3.997e-15
+      principal angles at r and i*r, degrees (roundoff near zero)
+      [0.00000000e+00 0.00000000e+00 8.53773646e-07 8.53773646e-07
+ 9.00000000e+01 9.00000000e+01]
+Finite checks supplement the general proof. No Lean formalization.

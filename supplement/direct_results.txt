@@ -1,0 +1,5 @@
+PASS n=2, 256 by 12, 9 parameters, 81 ordered projector pairs, max error 7.994e-15
+PASS n=3, 6561 by 12, 9 parameters, 81 ordered projector pairs, max error 6.217e-15
+PASS n=4, 65536 by 12, 9 parameters, 81 ordered projector pairs, max error 4.663e-15
+Errors use absolute squared-projector-distance differences, relative spectrum
+errors and eigenvector residuals divided by the largest Gram eigenvalue.

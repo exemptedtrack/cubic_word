@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "exact_coefficient_and_rank_checks": "PASS",
+  "input_order": "lexicographic permutations of xyz, L then R",
+  "matrix_sizes": [
+    2,
+    3
+  ],
+  "parameters": [
+    "0",
+    "1",
+    "-1",
+    "0.5773502691896258",
+    "0.5773502691896258j",
+    "0.7598356856515925",
+    "0.7598356856515925j",
+    "0.1",
+    "-0.4",
+    "(1.2+0.6j)",
+    "(-0-0.8j)",
+    "2",
+    "(0.2+0.3j)",
+    "0.5772540681943418j"
+  ],
+  "direct_evaluations": 28,
+  "hamilton_evaluations": 8,
+  "ordered_nonzero_pairs_n2": 169,
+  "successful_rewrites": 24,
+  "last_two_angles_degrees": {
+    "associative vs Poisson": [
+      30.0,
+      30.0
+    ],
+    "associative vs limit": [
+      60.0,
+      60.0
+    ],
+    "associative vs q=-3": [
+      90.0,
+      90.0
+    ],
+    "q=+3 vs q=-3": [
+      60.0,
+      60.0
+    ],
+    "same spectrum orthogonal example": [
+      90.0,
+      90.0
+    ],
+    "q=-1 vs q=1": [
+      60.0,
+      60.0
+    ]
+  },
+  "ranks_L_R_full": {
+    "3": [
+      6,
+      6,
+      6
+    ],
+    "-3": [
+      4,
+      4,
+      6
+    ]
+  },
+  "near_pole_diagnostics": [
+    {
+      "n": 2,
+      "q": -3.000999999999999,
+      "expected": 192096014.00038344,
+      "direct_SVD_condition": 192096016.76713562,
+      "raw_relative_error": 1.4402965042847882e-08,
+      "two_solve_relative_error": 4.1300296516055823e-14
+    },
+    {
+      "n": 3,
+      "q": -3.000999999999999,
+      "expected": 192096014.00038344,
+      "direct_SVD_condition": 192096017.64750037,
+      "raw_relative_error": 1.8985906402591013e-08,
+      "two_solve_relative_error": 1.2633227797209656e-12
+    }
+  ],
+  "tolerance": 2e-10,
+  "maximum_errors_scaled_by_max_of_one_and_largest_target_entry": {
+    "ordinary Gram": 6.661338147750939e-16,
+    "squared spectrum": 1.578983857244667e-15,
+    "fixed H": 1.7544265080496297e-14,
+    "all 144 Gram entries": 8.079064243370444e-16,
+    "Hamilton all 144 Gram entries": 1.084646515988887e-15,
+    "Jordan kernel": 2.420834847144833e-15,
+    "Livernet-Loday kernel": 4.107825191113079e-15,
+    "associator orbit": 2.8985781418752346e-15,
+    "rewrite residual": 1.455219925154142e-11,
+    "rewrite matrix": 1.8309322660432312e-12,
+    "rewrite norm": 5.943924924623116e-13,
+    "reverse rewrite": 1.4551943757547383e-11,
+    "rewrite condition via forward and reverse norms": 1.2633281979631213e-12,
+    "rewrite condition via SVD away from pole": 9.852317430727034e-15,
+    "principal cosines": 1.9984014443252818e-15,
+    "coordinate map residual": 4.884981308350688e-15,
+    "coordinate minimum attained": 1.98714451295533e-15,
+    "angles with Jordan": 7.771561172376096e-16,
+    "Jordan jump": 1.4802973661668753e-16,
+    "limit distance": 5.921189464667501e-16,
+    "same spectrum q=+3 and -3": 4.1869132231567315e-16
+  }
+}
